@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="AddEditUserForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AddWheelForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AdminForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AdminView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Cashier.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="CustomerSelectionForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="DashboardView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="InventoryUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ReportView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="SalesView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="ServiceManagementView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="ServiceSelectionForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="SignupForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="TransactionView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
